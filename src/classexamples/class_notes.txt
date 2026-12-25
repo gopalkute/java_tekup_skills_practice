@@ -1,0 +1,47 @@
+1. what is class in java?
+=> class is a blueprint of an object. it is a collection of
+   methods and/or variables.
+
+   * components of class => methods, variables and constructors
+
+2. why? need of classes?
+=> We need classes in Java because Java is an object-oriented
+   programming (OOP) language where every piece of code must
+   live inside a class, and classes allow you to model real-world
+   entities cleanly while keeping large programs organized.
+
+   We need classes in Java to organize code, reuse logic,
+   and represent real-world things cleanly.
+
+   * 6 Key Reasons *
+
+    1. Mandatory Rule => Everything in Java (even main())
+       must live inside a class.
+    2. Bundles Data + Actions => Keeps related variables and
+       methods together in one unit (e.g., BankAccount holds balance + deposit()).
+    3. Code Reusability => Write a Student class once, and create
+       1,000 students from it.
+    4. Custom Data Types => Lets you create your own complex types
+       like Car or Employee, instead of just basic int or String.
+    5. Data Security => Protects sensitive data using private
+       variables so outside code cannot change it directly.
+    6. Easy Maintenance => Splits big projects into small,
+       manageable pieces (User, Payment, Order) that are easy to fix.
+
+
+3. syntax to create class in java?
+
+    * we use class keyword to create class in java
+
+    class ClassName{
+        //variables and/or methods
+    }
+
+
+   * Quick Example: Two Cars *
+
+    Without a class => Messy separate variables
+           (car1Color, car1Speed, car2Color, car2Speed).
+
+    With a class => Write Car once, then cleanly create
+            car1 and car2 objects.

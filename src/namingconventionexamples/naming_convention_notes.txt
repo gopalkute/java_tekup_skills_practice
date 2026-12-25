@@ -1,0 +1,48 @@
+1. what is naming convention in java?
+=> In Java, naming conventions are a set of standard rules
+   and best practices for naming identifiers such as classes,
+   variables, methods, packages, and constants.
+
+   the Java compiler will not throw an error if you ignore them,
+   following these conventions makes your code readable,
+   consistent, and immediately understandable to other developers.
+
+2. why? need of naming conventions?
+=> Instant Recognition =>
+       Just by looking at capitalization, a developer knows
+       whether Order is a class, order is a variable, order()
+       is a method, or ORDER is a constant.
+
+   Avoids Conflicts =>
+       Following standard naming prevents accidental name clashes
+       with Java's built-in classes and keywords.
+
+
+3. standard naming convention rules
+
+   a) classes and interfaces => PascalCase => Start with an
+        uppercase letter; capitalize every new word; use nouns
+        (adjectives for interfaces).
+
+      example => Student, BankAccount
+
+   b) methods => camelCase => Start with a lowercase letter;
+         capitalize every new word; use verbs.
+
+      example => main(), calculateSalary(), getName()
+
+   c) variable => camelCase => Start with a lowercase letter;
+         capitalize every new word; use short, meaningful nouns.
+
+      example => age, firstName, lastName
+
+   d) constant => UPPER_SNAKE_CASE => All uppercase letters;
+         separate words with underscores (_).
+
+      example => MAX_VALUE, PI, DEFAULT_TIMEOUT
+
+   e) package => lowercase => All lowercase letters;
+          separate sub-packages with dots; avoid underscores.
+
+      example => java.util, namingconventionexamples
+

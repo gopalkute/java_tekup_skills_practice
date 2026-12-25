@@ -1,0 +1,31 @@
+1. what is type casting in java?
+=> Type casting in Java is the process of converting a
+   variable from one data type to another.
+
+2. why type casting needed?
+=> Type casting is needed because Java is a strictly
+   typed language, meaning variables cannot freely mix
+   or change types without explicit rules.
+
+   reasons for type casting => Preventing Accidental Data Loss
+   (double to int), Performing Accurate Math Operations,
+   Writing Flexible, Reusable Code (Polymorphism),
+   Working with External Libraries and APIs( if you need to
+   pass int data to a method, but you have double)
+
+3. types of type casting?
+=> there are two types of type casting in java.
+     1. Primitive Type Casting => java handle in two ways
+       a. Widening(Implicit)  b. Narrowing(Explicit)
+
+       * Narrowing casting formula *
+       res = (((num % cycle) + cycle + offset) % cycle) - offset
+       where => cycle = 2^n and offset = 2^(n-1)
+       for char offset is 0.
+
+     2. Object Reference Casting => when working with inheritance,
+     you can cast objects between parent and child types.
+       a. Up Casting(Implicit)  b. Down Casting(Explicit)
+
+     syntax of casting =>
+       datatype variable_name = (datatype) value;

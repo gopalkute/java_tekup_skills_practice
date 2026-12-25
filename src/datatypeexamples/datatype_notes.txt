@@ -1,0 +1,43 @@
+1. what is datatypes in java?
+=> the datatypes are the type which define which data is stored
+   inside memory location.
+   it declares the type of data.
+   "a data type specifies the kind of value a variable
+    can store, how much memory it uses, and what operations
+    can be performed on it"
+
+2. why? need of datatypes?
+=> without datatypes the memory wastage and
+   data loss risks occur.
+   "Data types are needed in Java to control how
+   memory is allocated, ensure code safety, and
+   define what operations can be performed on data.
+   Without them, the Java Virtual Machine (JVM) wouldn't
+   know how to store or process the information in
+   your program."
+
+    with datatypes we can achieve =>
+    Efficient Memory Management, Compile-Time Error Checking
+    (Type Safety), Defining Valid Operations, Data Interpretation.
+    Computers store everything in binary (0s and 1s).
+    A data type tells the JVM how to read a specific sequence
+    of bits—whether to display it as the number 65, the
+    character 'A', or part of a decimal.
+
+3. types of datatype in java?
+=> there are two types of datatypes in java.
+    1. Primitive Datatypes
+      Primitive types are built directly into the Java
+      language and store simple, raw values directly in
+      memory. There are 8 primitive data types.
+      1)byte, 2)short, 3)char, 4)int, 5)long,
+      6)float, 7)double, 8)boolean
+
+      * Calculate the range using given formula *
+      -2^(n-1) to 2^(n-1) - 1  where n is no of bit size in datatype
+
+      datatype declare in given ways=>
+        1. datatype variable_name;
+        2. datatype variable_name = value;
+
+    2. Non-Primitive Datatypes
