@@ -1,0 +1,15 @@
+1. class => blueprint of an object
+2. syntax => rules of programming language
+3. object
+4. method
+5. variable
+6. datatype
+7. keyword => predefined and reserved words
+8. operator
+9. access modifier
+10. compiler
+11. interpreter
+12. JDK, JRE, JVM
+13. flow control statement
+14. package => example of hall, bedroom and kitchen
+15. naming convention
