@@ -1,0 +1,27 @@
+1. accessing variables and methods of class using object.
+=> In Java, you access variables and methods of a class using
+   the dot operator (.) on an object reference after creating
+   the object with the new keyword.
+
+2. syntax of accessing variables and methods
+
+  a) variable access => objectName.variableName;
+  b) method access => objectName.methodName();
+
+3. rules
+
+=> Separate Copies per Object => If you create a second object
+    (Student s2 = new Student();), changing s2.name will not
+    affect s1.name. Each object keeps its own independent copy
+    of the variables.
+
+=> Access Modifiers Matter => You can only access variables
+    and methods directly with object.member if they are accessible
+    (such as public or default package-private). If a variable is
+    marked private, you must access it through public getter and
+    setter methods instead.
+
+=> Static vs. Non-Static => Non-static (instance) variables and
+    methods require an object to be accessed. static variables and
+    methods belong to the class itself and are accessed using the
+    class name (ClassName.methodName()).

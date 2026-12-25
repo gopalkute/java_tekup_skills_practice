@@ -1,0 +1,50 @@
+1. what is method in java?
+=> method in java is a block of code which is executed when it
+   is called.
+   "A method in Java is a reusable block of code inside a
+   class that performs a specific task and only runs when
+   it is called"
+
+2. why? need of methods?
+=> You need methods in Java primarily for code reusability,
+   modularity, and maintainability, allowing you to break
+   complex programs into small, manageable, and repeatable tasks.
+
+   with methods => Easier Debugging and Testing, Improved
+   Readability.
+
+3. types of methods in java?
+=> there are 4 cases of methods in java which are given below:
+   1) void sayHello(){} -> void return type with method name
+   2) void sayHello(String name){} -> void return type with
+      method name and parameters.
+   3) int randomNumber(){} -> other than void return type with
+      method name.
+   4) int addition(int a, int b){} -> other than void return type
+      with method name and parameters.
+
+   * Syntax of method creation *
+     returnType methodName(parameters){
+        //logic
+     }
+     //parameters are optional
+
+observations:
+   => we cannot create method inside method.
+     ex- void showName(){
+        int random(){
+
+        }
+     }
+     //this is not allowed in java
+
+   => but one method can call another method inside it.
+      we can call a method inside another method
+      ex- void showName(){
+         random();
+      }
+      //this is allowed
+
+   => In Java, every method is a behavior of a class or object.
+      A method is an action, not a container that can own other
+      actions.

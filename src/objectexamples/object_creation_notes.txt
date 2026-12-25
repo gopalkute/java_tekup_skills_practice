@@ -1,0 +1,41 @@
+1. what is object in java?
+=> it is an instance of class.
+
+   In Java, an object is a real-world entity or a specific
+   instance created from a class. While a class is just an
+   abstract blueprint, an object is the actual thing built
+   from that blueprint that takes up memory and performs actions
+   in your program.
+
+2. why? need of object?
+=> We need objects in Java because a class is only an abstract
+   blueprint that cannot hold real data or run actions on its own
+   until you create an object from it.
+
+
+   * 5 Key Reasons *
+
+    1. Access Class Features => You cannot use normal variables
+         or methods inside a class until you create an object.
+    2. Keep Data Separate => Lets one BankAccount class hold
+         different balances for Ram (500) and Shyam (1200) without
+         mixing them up.
+    3. Allocate Memory => A class uses zero data memory; creating
+         an object (new) reserves actual space to store data.
+    4. Real-World Interaction => Lets parts of a program work
+         together naturally (e.g., Customer → Order → Payment).
+    5. Reuse Without Repeating => Create 500 Student objects from
+         one class instead of writing 500 sets of variables.
+
+    * Example : Phone *
+
+    • Class (Phone): A drawing on paper—you cannot call anyone
+         with a drawing.
+    • Objects (myPhone, yourPhone): Real physical phones built
+         from that drawing—each has its own number and can make
+         calls.
+
+3. Syntax of create object in java.
+
+   // by using new keyword we can create object of class.
+   ClassName objectName = new ClassName();

@@ -1,0 +1,125 @@
+Question 1 => What is the output of the following code?
+    int x = 5;
+    boolean res = (x > 10) & (++x > 5);
+    System.out.println("res: " + res + ", x: " + x);
+A) res: false, x: 5
+B) res: false, x: 6
+C) res: true, x: 6
+D) Compilation error
+
+=> B)
+
+
+Question 2 => What is the output of the following code?
+    int y = 5;
+    boolean res = (y == 5) | (++y > 10);
+    System.out.println("res: " + res + ", y: " + y);
+A) res: true, y: 5
+B) res: false, y: 6
+C) res: true, y: 6
+D) Compilation error
+
+=> C)
+
+Question 3 => What does this snippet print?
+    boolean a = true;
+    boolean b = true;
+    boolean c = false;
+    System.out.println((a ^ b) + " " + (a ^ c));
+A) true false
+B) false true
+C) true true
+D) false false
+
+=> B)
+
+Question 4 => What happens when this code runs?
+    String text = null;
+    boolean isValid = (text != null) && (text.length() > 0);
+    System.out.println("isValid: " + isValid);
+A) Throws NullPointerException
+B) Prints isValid: true
+C) Prints isValid: false
+D) Compilation error
+
+=> C)
+
+Question 5 => What is the result of executing this code?
+    int a = 10, b = 0;
+    if (b == 0 || (a / b > 2)) {
+        System.out.println("Safe execution");
+    } else {
+        System.out.println("Unsafe execution");
+    }
+A) Throws ArithmeticException
+B) Prints Safe execution
+C) Prints Unsafe execution
+D) Prints nothing
+
+=> B)
+
+Question 6 => What is printed by the following snippet?
+    boolean flag = false;
+    if (flag = true || false) {
+        System.out.println("Inside if: " + flag);
+    }
+A) Inside if: true
+B) Inside if: false
+C) Prints nothing
+D) Compilation error
+
+=> A)
+
+Question 7 => What is the value of result?
+    boolean result = true || false && false;
+    System.out.println("result: " + result);
+A) result: false
+B) result: true
+C) Compilation error (ambiguous precedence)
+D) Throws RuntimeException
+
+=> A) wrong, correct => B)
+
+Question 8 => What will be the output?
+    boolean isWeekend = true;
+    boolean isHoliday = false;
+
+    boolean expr1 = !(isWeekend || isHoliday);
+    boolean expr2 = !isWeekend && !isHoliday;
+    System.out.println(expr1 == expr2);
+A) false
+B) true
+C) Compilation error
+D) null
+
+=> B)
+
+Question 9 => What is the exact output printed to the console?
+    static boolean check(String name, boolean val) {
+        System.out.print(name + " ");
+        return val;
+    }
+
+    public static void main(String[] args) {
+        boolean res = check("A", false) && check("B", true) || check("C", true);
+        System.out.println("-> " + res);
+    }
+A) A B C -> true
+B) A -> false
+C) A C -> true
+D) A B -> false
+
+=> C)
+
+Question 10 => What is the final value of status?
+    boolean status = true;
+    status &= (5 > 10);
+    status |= (3 == 3);
+    status ^= true;
+    System.out.println("Final status: " + status);
+A) Final status: true
+B) Final status: false
+C) Compilation error on ^=
+D) Compilation error on &=
+
+=> B)

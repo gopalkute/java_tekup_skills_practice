@@ -1,0 +1,49 @@
+1. what is operators in java?
+=> Operators in Java are special symbols that perform specific
+   operations on one, two, or three values (called operands)
+   and return a result
+
+2. why? need of operators?
+=> We need operators in Java because variables only store
+   data. We need operators in Java to perform calculations,
+   make decisions, store and update variable states,
+   control loops, check object types, and write concise,
+   readable code.
+
+3. types of operators?
+=> Java categorizes its operators into 8 main types based on
+   the operation they perform and the number of operands they take.
+
+   1) Arithmetic Operators => Used to perform basic mathematical
+        operations on numbers. (+, -, *, /, %)
+
+   2) Unary Operators => Require only one operand to perform
+        actions like incrementing, decrementing, or inverting a
+        value. (++, --, +, -, !)
+
+   3) Assignment Operators => Used to assign or update values
+        in variables. (=) and Compound assignments (+=, -=, *=, /=, %=)
+
+    4. Relational (Comparison) Operators => Compare two values
+        and always return a boolean result (true or false).
+        • Relational: ==, !=, >, <, >=, <=
+
+    5. Logical Operators => Used to combine multiple boolean
+        conditions or invert a boolean result (commonly used in
+        if statements and loops).
+        • Logical: && (AND), || (OR), ! (NOT)
+
+    6. Ternary Operator => The only Java operator that takes
+        three operands; acts as a compact one-line if-else
+        statement. (?:)
+        • condition ? value_if_true : value_if_false)
+
+    7. Bitwise & Shift Operators => Perform bit-by-bit operations
+        directly on integer types (int, long, short, byte, char).
+        • Bitwise: & (AND), | (OR), ^ (XOR), ~ (Complement)
+        • Shift: << (Left shift), >> (Signed right shift), >>> (Unsigned right shift)
+
+    8. Type Comparison Operator (instanceof) => Checks whether
+        an object is an instance of a specific class, subclass,
+        or interface, returning true or false.
+        • Example: if (myObj instanceof String)
