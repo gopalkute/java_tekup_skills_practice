@@ -1,0 +1,33 @@
+1. what is array in java?
+=> collection of similar datatype values. array can store similar
+   type of data, we can call it as homogenous data.
+
+   *An array in Java is a container object that holds a
+   fixed number of values of a single data type.*
+
+    Characteristics => fixed size, Same data type, Zero-based indexing,
+      Stored as an object, they come with a built-in .length
+      property to check their size.
+
+
+2. why? need of array?
+=> Arrays are needed in Java to store and manage large
+   groups of related data under a single variable name
+   instead of declaring hundreds of separate variables.
+
+   array has Clean and organized code, Easy processing with
+   loops, Fast data access (Random Access), Easy sorting and
+   searching, Foundation for other data structures.
+
+3. syntax
+
+   //declaration of array
+   case 1:
+      datatype[] arrReferenceName = new datatype[size];
+      //here datatype need to be same to both side
+
+   case 2:
+      datatype[] arrReferenceName = {value1, value2, ...};
+
+   //access and initialize/update elements in array
+      arrReferenceName[index] = value;
