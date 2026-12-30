@@ -1,2 +1,42 @@
 1. what is flow control in java?
-=>
+=> Flow control in Java is the order in which individual
+   statements, instructions, or method calls are executed.
+   By default, Java executes code sequentially from top to
+   bottom, one line after another.
+
+   Flow control statements allow you to break out of that
+   linear path to make decisions, repeat actions, or jump
+   to different parts of your program.
+
+2. why? need of flow control?
+=> Flow control is needed so your program can handle
+   real-world situations, make decisions, and avoid
+   repeating code manually.
+
+   To react to user input and changing data, To avoid writing
+   repetitive code, To process unknown amounts of data, To
+   save time and computing power, To handle errors safely.
+
+3. types of flow control?
+=> Java has three main types of flow control statements:
+   Decision-Making, Looping, and Branching.
+
+   1. Decision-Making (Selection) Statements
+      Used to execute specific blocks of code based on whether
+      a condition is true or false.
+
+      • if statement: Runs a block of code only if a
+          condition is true.
+      • if-else statement: Chooses between two blocks of
+          code (true path vs. false path).
+      • if-else-if ladder: Tests multiple conditions one
+          by one from top to bottom.
+      • Nested if: An if statement placed inside another
+          if statement for multi-step checks.
+      • switch statement / expression: Matches a single
+          variable against multiple fixed case values
+          (cleaner than a long if-else-if ladder).
+
+   2. Looping (Iteration) Statements
+
+   3. Branching (Jump) Statements
